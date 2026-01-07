@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: black;
+    height: 100vh;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+
+.str-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#menu-icon {
+    margin-left: 15px;
+
+}
+
+#youtube-logo {
+    width: 150px;
+}
+
+.mid-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 15px;
+}
+
+.search-container {
+    position: relative;
+    display: inline-block;
+
+}
+
+.search-container input {
+    padding-right: 50px;
+    border: none;
+    width: 500px;
+    padding: 10px 10px;
+    border-radius: 20px 20px 20px 20px;
+    font-size: 18px;
+    margin-left: 0px;
+    margin-right: 20px;
+
+}
+
+.search-container .search-btn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #ccc;
+    border: none;
+    color: black;
+    cursor: pointer;
+    padding: 5px;
+    width: 80px;
+    height: 41px;
+    border-radius: 0 20px 20px 0;
+}
+
+.fa-solid fa-microphone {
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+.right-nav {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+    gap: 15px;
+}
+
+#cre-btn {
+    height: 38px;
+    width: 80px;
+    border: none;
+    border-radius: 20px;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#profile-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 60%;
+}
+
+.vertical-menu {
+    display: inline-flex;
+    flex-direction: column;
+    width: 100px;
+    /* height: 200px; */
+    padding-top: 20px;
+    gap: 25px;
+
+}
+
+#home,
+#Favorites,
+#Subscriptions,
+#user {
+    font-size: 12px;
+}
+
+.vertical-menu>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+    gap: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 6px 0;
+
+}
+
+.vertical-menu>div i {
+    font-size: 20px;
+    display: block;
+}
+
+.vertical-menu>div span {
+    margin-top: 0;
+    font-size: 12px;
+}
+.horizontal-div{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-left: 46px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    padding: 0px;
+
+}
+.horizontal-div>button{
+    display: flex;
+    flex-direction: row;
+    padding: 10px 10px;
+    /* height: 35px; */
+    width: auto;
+    border: none;
+    border-radius: 10px;
+    background-color: #414141;
+    color: white;
+    font-size: 15px;
+    margin-right: 8px;
+    margin-top: 10px;
+   
+    
+}
+#all{
+    background-color: white;
+    color: black;
+}
+#main-container{
+    display: flex;
+    margin-left: 110px;
+    margin-top: 0px;
+}
+#videos{
+    display: inline-flex;
+    margin-left: 40px;
+    margin-top: 20px;
+    gap: 20px;
+}
+.video-card{
+    width: 330px;
+    height: 240px;
+    background-color: #212121;
+    border-radius: 10px;
+   margin-right: 15px;
+}
+.main-section{
+    display: flex;
+    flex-direction: row;
+}
